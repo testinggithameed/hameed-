@@ -1,0 +1,9 @@
+---
+
+- mhost1
+  gather_facts: no
+  vars:
+
+  tasks:
+    - name: test file for git
+      debug:
